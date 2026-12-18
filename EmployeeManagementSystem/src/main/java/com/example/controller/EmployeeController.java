@@ -9,7 +9,10 @@ import com.example.entity.Employee;
 
 @RestController
 @RequestMapping("/employees")
-@CrossOrigin(origins="http://localhost:5173")
+@CrossOrigin(origins = {
+	    "http://localhost:5173",
+	    "https://employeemanagement-frontend-ten.vercel.app"
+	})
 public class EmployeeController {
 	
 	private final EmployeeService service;
